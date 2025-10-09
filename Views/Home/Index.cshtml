@@ -3,6 +3,12 @@
 }
 
 <div>
-    <h1>Index</h1>
-    <p>Bienvenidos al sitio web de NombreProyecto</p>
+    <h1>Inicio</h1>
+    <p>Bienvenidos al Ahorcado</p>
+<form action='@Url.Action("Comenzar","Home")' method= "post">
+    <input type="text" name="username" placeholder="Ingresar Username"/>
+    <input type="text" name="dificultad" placeholder="Ingresar Dificultad"/>
+    <input type="submit" value = "Empezar" />
+</form>
 </div>
+

@@ -1,0 +1,21 @@
+@{
+    ViewData["Title"] = "Juego";
+}
+
+<section>
+ <div><h1 id="pantalla"></h1></div>
+<input type ="text" name="letra" placeholder="ponga una letra" id="letra">
+<button onclick="hacerIntento()">Intentar</button>
+<button onclick="arriesgarPalabra()">arriesgar</button>
+<form action='@Url.Action("FinJuego","Home")' method= "post">
+<input type="text" readonly id="intentos" name="intentos">
+    <input type="submit" value = "FIN" id="FIN"/>
+    
+</form>
+
+
+
+<script src="~/js/site.js"></script>
+<script>
+    iniciar('@ViewBag.palabra');
+</script>
