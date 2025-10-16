@@ -25,9 +25,11 @@ public class HomeController : Controller
         Juego Juegos = Objeto.convertirStringAObjeto<Juego>(Juegostring);
         ViewBag.jugadores = Juegos.Jugadores;
         }
-        else{
-            ViewBag.jugadores = "no hay jugadores registrados";
+        else
+        {
+        ViewBag.Jugadores = new List<Usuario>();
         }
+
         
         return View();
     }

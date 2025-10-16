@@ -38,7 +38,7 @@ function hacerIntento()
         }
     }
     letraInput.value = "";
-    intentos2.textContent = intentos;
+    intentos2.value = intentos;
     actualizarPantalla();
 }
 

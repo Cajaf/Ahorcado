@@ -9,6 +9,19 @@
     <input type="text" name="username" placeholder="Ingresar Username"/>
     <input type="text" name="dificultad" placeholder="Ingresar Dificultad"/>
     <input type="submit" value = "Empezar" />
+        @if (ViewBag.Jugadores != null && ViewBag.Jugadores.Count > 0)
+    {
+        foreach (Usuario item in (List<Usuario>)ViewBag.Jugadores)
+        {
+            <h2>@item.Nombre</h2>
+            <p>Intentos: @item.CantidadIntentos</p>
+        }
+    }
+    else
+    {
+        <h2>No hay jugadores registrados</h2>
+    }
+    
 </form>
 </div>
 

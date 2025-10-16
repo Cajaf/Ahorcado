@@ -58,6 +58,7 @@ private void llenarListaPalabras()
 public void InicializarJuego(string usuario,int dificultad)
 {
 JugadorActual = new Usuario(usuario);
+Jugadores = new List<Usuario>();
 llenarListaPalabras();
 PalabraActual = CargarPalabra(dificultad);
 }
